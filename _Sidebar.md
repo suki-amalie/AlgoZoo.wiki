@@ -6,3 +6,4 @@
 4. [[Deployment]]
 5. [[Roles and Workflows]]
 6. [[Contributing]]
+7. [[Troubleshooting]]
