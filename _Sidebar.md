@@ -5,3 +5,4 @@
 3. [[Code Execution and Visualizer]]
 4. [[Deployment]]
 5. [[Roles and Workflows]]
+6. [[Contributing]]
